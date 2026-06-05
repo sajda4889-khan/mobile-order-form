@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mobile order form</title>
+    <style>
+        body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #ebeaef;
+}
+
+/* Main Heading */
+h1{
+    text-align: center;
+    color: #4b148c;
+    font-size: 55px;
+    margin-top: 20px;
+    font-family: Georgia, serif;
+}
+
+/* Subtitle text */
+p{
+    text-align: center;
+    color: #666;
+    font-size: 18px;
+}
+
+/* Horizontal line design */
+hr{
+    width: 550px;
+    height: 3px;
+    background-color: #785acc;
+    border: none;
+    border-radius: 10px;
+    margin: 10px auto;
+}
+
+/* Container box */
+.container{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* Form box design */
+.form-box{
+    width: 550px;
+    background: white;
+    padding: 40px 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Labels */
+label{
+    font-size: 20px;
+    font-weight: 600;
+    color:rgb(1, 1, 1) ;
+}
+
+/* Inputs, dropdown, textarea */
+input[type="text"],
+input[type="number"],
+select{
+    width: 100%;
+    padding: 14px 18px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    border: 2px solid #e4e4e4;
+    outline: none;
+    font-size: 16px;
+}
+
+/* Focus effect */
+input:focus,
+select:focus{
+    border-color: #7c4dff;
+}
+
+/* Radio & checkbox spacing */
+input[type="radio"],
+input[type="checkbox"]{
+    accent-color: #7c4dff;
+    transform: scale(1.2);
+    margin-right: 6px;
+}
+
+/* Button styling */
+button{
+    padding: 14px 30px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+
+}
+
+/* Submit button */
+button[type="submit"]{
+    background: linear-gradient(90deg, #6f42c1, #7c4dff);
+    color: white;
+}
+
+/* Reset button */
+button[type="reset"]{
+    background: linear-gradient(90deg,   #ddd,rgb(106, 106, 87)) ;
+}
+    </style>
+</head>
+<body>
+    <h1 align="center">📱MobiPlanet</h1>
+    
+    <p align="center">Fill out the below form  to place your order </p>
+    <hr>
+    <div class="container">
+        <div class="form-box">
+            <form action="">
+
+                <label for=""><u> 👤 Customer Name: </u> </label> <br> 
+                <input type="text" placeholder="Enter your Full Name" required> <br> <br>
+
+                <label for=""><u> ☎️ Contact Number:</u> </label>  <br> 
+                <input type="number" placeholder="Enter your Phone Number" required> <br><br>
+
+                <label for=""> <u>📱Select Mobile Brand: </u></label> <br>
+                <select name="" id="">
+                    <option value="" selected disabled> --select brand--</option>
+                    <option value="Apple"> Apple</option>
+                    <option value="Samsung">Samsung</option>
+                    <option value="Infinix">Infinix</option>
+                    <option value="Oppo">Oppo</option>
+                    <option value="Realme">Realme</option>
+                    <option value="Vivo">Vivo</option>
+                    <option value="Redmi">Redmi</option>
+                    <option value="Nokia">Nokia</option>
+                    <option value="Tecno">Tecno</option>
+                </select> <br> <br>
+
+                <label for=""><u> ✨ Mobile condition :</u></label> <br>
+                <input type="radio" name="Mobile condition" value="New">New 
+                <input type="radio" name="Mobile condition" value="Used">Used <br><br>
+                <br>
+
+                <label for=""> <u>📦 Accessories Required :</u></label> <br> 
+                <input type="checkbox" name="Accessories Required" value="Charger">🔌 charger  &nbsp;  &nbsp;  &nbsp; &nbsp; <input type="checkbox" nmae="Accessories Required" value="Power bank"> 🔋 Power bank  &nbsp; &nbsp; &nbsp; &nbsp; <br>
+                 <input type="checkbox" name="Accessories Required" value="Earphones">🎧 Earphones &nbsp;&nbsp; <input type="checkbox" name="Accessories Required" value="Screen Protector">📱 Screen Protector &nbsp; &nbsp; <br>
+                  <input type="checkbox" name="Accessories Required" value="Mobile cover"> 📱Mobile cover&nbsp; <input type="checkbox" name="Accessories Required" value="Memory card">💾 Memory card <br> <br> <br>
+
+                  <label for=""><u>💳 Payment method :</u></label> <br>
+                  <select name="" id="">
+                    <option value="" selected disabled> --select payment method--</option>
+                    <option value="Bank transfer">Bank transfer</option>
+                    <option value="Jazzcash">Jazzcash</option>
+                    <option value="Easypasia">Easypasia</option>
+                  </select> <br> <br>
+
+                  <label for=""> <u>💬  Additional Note:</u> </label> <br> 
+                  <input type="text" >  <br> <br>
+
+                  <button type="submit"> place order</button> &nbsp; <button type="reset"> clear form</button>
+                </form>
+            </div>
+        </div>
+</body>
+</html>
